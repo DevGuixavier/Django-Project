@@ -15,3 +15,6 @@ def cadastro_view(request):
 
 def home_view(request):
     return render(request, 'usuarios/home.html')
+
+def profile_view(request):
+    return render(request, 'usuarios/home.html')
